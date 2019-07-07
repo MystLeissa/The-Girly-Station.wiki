@@ -17,3 +17,5 @@ There are some quirks to be aware of with the new firing pin types:
   - Most can't be emagged; but can be replaced by another type
   - Girlpins can directly replace other pins without having to preform a removal craft
   - Miner's Pins are expected to replace Mindshield Pin's as the default "Exploit"-type OP; This is intended behavior
+  - Admin Pins delete (not explode) the gun on removal
+  - Instant Death labelled as such are pre-slotted with an admin pin as of The-Girly-Station-patch-1 branch.
