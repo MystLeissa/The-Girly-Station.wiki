@@ -1,0 +1,1 @@
+[Firing Pins](https://github.com/MystLeissa/The-Girly-Station/wiki/Firing-Pins)
