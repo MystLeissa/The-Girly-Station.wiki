@@ -5,3 +5,5 @@
 [pAI Camera Jack](https://github.com/MystLeissa/The-Girly-Station/wiki/pAI-Camera-Jack)
 
 [Pocket Protectors](https://github.com/MystLeissa/The-Girly-Station/wiki/Pock-Protectors)
+
+[Powered Headsets](https://github.com/MystLeissa/The-Girly-Station/wiki/Powered-Headsets)
