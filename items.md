@@ -1,3 +1,4 @@
 New Items Added in "The Girly Station"
 
 [Sleep Sacks](https://github.com/MystLeissa/The-Girly-Station/wiki/sleep-sack)
+[The Girly Stuff Vendor](https://github.com/MystLeissa/The-Girly-Station/wiki/Girly-Stuff-Vendor)
