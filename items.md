@@ -5,3 +5,5 @@ New Items Added in "The Girly Station"
 [The Girly Stuff Vendor](https://github.com/MystLeissa/The-Girly-Station/wiki/Girly-Stuff-Vendor)
 
 [Ignite Anywhere Match](https://github.com/MystLeissa/The-Girly-Station/wiki/Strike-Anywhere-Match)
+
+[Accessories](https://github.com/MystLeissa/The-Girly-Station/wiki/Accessories)
