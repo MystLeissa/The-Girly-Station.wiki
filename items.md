@@ -7,3 +7,5 @@ New Items Added in "The Girly Station"
 [Ignite Anywhere Match](https://github.com/MystLeissa/The-Girly-Station/wiki/Strike-Anywhere-Match)
 
 [Accessories](https://github.com/MystLeissa/The-Girly-Station/wiki/Accessories)
+
+[Lockable Schoolgirl Outfits](https://github.com/MystLeissa/The-Girly-Station/wiki/Lockable-School-Girl-Outfits)
