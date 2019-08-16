@@ -9,3 +9,5 @@ New Items Added in "The Girly Station"
 [Accessories](https://github.com/MystLeissa/The-Girly-Station/wiki/Accessories)
 
 [Lockable Schoolgirl Outfits](https://github.com/MystLeissa/The-Girly-Station/wiki/Lockable-School-Girl-Outfits)
+
+[Mailchutes](https://github.com/MystLeissa/The-Girly-Station/wiki/Mailchutes)
