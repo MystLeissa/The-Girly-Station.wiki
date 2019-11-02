@@ -7,3 +7,8 @@ This uniform is similar to the lockable uniforms but has different unique traits
 * No Pockets
 * Custom Assets
 
+Can Be Found in:
+
+* Girly Stuffs Vendor
+* Pink Stuffz Vendor
+* Schoolgirl Cargo Pack.
