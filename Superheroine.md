@@ -11,7 +11,7 @@ They spawn with the following items:
 
 * Headphones
 * Winter Boots
-* Magical Girl Uniform,
+* Magical Girl Uniform
 * Box of Evidence bags 
 * Forensic Scanner
 * Police Baton
