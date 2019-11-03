@@ -9,15 +9,11 @@ The Superheroine is The Girly Station's first custom job since forking from /tg/
 
 They spawn with the following items:
 
-* Headphones
 * Winter Boots
 * Magical Girl Uniform
 * Box of Evidence bags 
 * Forensic Scanner
 * Police Baton
 * Implanted with Mindshield
-
-They spawn WITHOUT the following standard items:
-
 * PDA
-* Radio Headset
+* Radio Headset with Medical and Security Encryption Keys
