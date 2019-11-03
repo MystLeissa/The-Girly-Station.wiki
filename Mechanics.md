@@ -15,3 +15,5 @@ Altered Mechanics in "The Girly Station"
 [Item Persistence](https://github.com/MystLeissa/The-Girly-Station/wiki/Round-Persistence-Revived)
 
 [Traitor Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Traitor-Changes)
+
+[Superheroine Job](https://github.com/MystLeissa/The-Girly-Station/wiki/Superheroine)
