@@ -15,6 +15,7 @@ They spawn with the following items:
 * Box of Evidence bags 
 * Forensic Scanner
 * Police Baton
+* Implanted with Mindshield
 
 They spawn WITHOUT the following standard items:
 
