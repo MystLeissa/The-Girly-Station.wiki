@@ -18,4 +18,6 @@ Altered Mechanics in "The Girly Station"
 
 [Silicon Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Silicon-Changes)
 
+[Random Event Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Random-Event-Changes)
+
 [Superheroine Job](https://github.com/MystLeissa/The-Girly-Station/wiki/Superheroine)
