@@ -16,4 +16,6 @@ Altered Mechanics in "The Girly Station"
 
 [Traitor Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Traitor-Changes)
 
+[Silicon Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Silicon-Changes)
+
 [Superheroine Job](https://github.com/MystLeissa/The-Girly-Station/wiki/Superheroine)
