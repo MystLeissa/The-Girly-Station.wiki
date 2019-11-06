@@ -17,3 +17,5 @@ They spawn with the following items:
 * Implanted with Mindshield
 * PDA
 * Radio Headset with Medical and Security Encryption Keys
+
+Note: If you select a male character in character selection Superheroine Job will force you to female gender. For admin job changes this is preformed as a part of equipping the job outfit.
