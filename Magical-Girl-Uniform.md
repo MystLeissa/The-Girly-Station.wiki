@@ -1,6 +1,6 @@
 This uniform is similar to the lockable uniforms but has different unique traits:
 
-* Always Locked - No Removal once worn
+* Always Locked - No Removal once worn unless the wearer is dead
 * No Prevention of wearing suits/armor
 * Lava/Fire/Acid Proof
 * Sensors are locked and forced to full similar to the Prisoner Uniform
