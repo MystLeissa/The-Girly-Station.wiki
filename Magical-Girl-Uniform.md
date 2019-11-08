@@ -12,3 +12,4 @@ Can Be Found in:
 * Girly Stuffs Vendor
 * Pink Stuffz Vendor
 * Schoolgirl Cargo Pack.
+* The transformed Superheroine
