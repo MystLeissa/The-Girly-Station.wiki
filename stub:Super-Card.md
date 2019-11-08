@@ -1,1 +1,1 @@
-See Mechanics/Superheroine
+See [Superheroine](https://github.com/MystLeissa/The-Girly-Station/wiki/Superheroine)
