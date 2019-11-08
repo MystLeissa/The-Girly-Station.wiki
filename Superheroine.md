@@ -28,4 +28,8 @@ When they transform they lose all gear on them and gain the following items:
 * Radio Headset with Medical and Security Encryption Keys
 * Cloaker Belt
 
-Note: If you select a male character in character selection transforming into the Superheroine Job will force you to female gender. Names are not updated (although I'm thinking on how to do this currently).
+When the Superheroine dies all the gear they were carrying is destroyed instead leaving behind a single "Super Card" allowing someone else to transform.
+
+Superheroine names are randomly assigned at Transformation, and they are ALWAYS female after transformation.
+
+Note: Most Antags can't transform using the "Super Card".
