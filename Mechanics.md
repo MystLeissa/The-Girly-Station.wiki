@@ -1,5 +1,9 @@
 Altered Mechanics in "The Girly Station"
 
+Gameplay:
+
+[Superheroine Job](https://github.com/MystLeissa/The-Girly-Station/wiki/Superheroine)
+
 [Firing Pins](https://github.com/MystLeissa/The-Girly-Station/wiki/Firing-Pins)
 
 [Girl Radio](https://github.com/MystLeissa/The-Girly-Station/wiki/Girl-Radio)
@@ -14,10 +18,16 @@ Altered Mechanics in "The Girly Station"
 
 [Item Persistence](https://github.com/MystLeissa/The-Girly-Station/wiki/Round-Persistence-Revived)
 
-[Traitor Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Traitor-Changes)
+Structures:
+
+[Mailchutes](https://github.com/MystLeissa/The-Girly-Station/wiki/Mailchutes)
+
+[The Girly Stuff Vendor](https://github.com/MystLeissa/The-Girly-Station/wiki/Girly-Stuff-Vendor)
+
+Misc Changes:
 
 [Silicon Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Silicon-Changes)
 
 [Random Event Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Random-Event-Changes)
 
-[Superheroine Job](https://github.com/MystLeissa/The-Girly-Station/wiki/Superheroine)
+[Traitor Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Traitor-Changes)
