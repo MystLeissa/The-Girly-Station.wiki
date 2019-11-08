@@ -15,6 +15,7 @@ Transformation Sequence:
 * Can Transform by using the "Super Card" located in the right pocket. 
 * Transformation uses up the card and is permanent.
 * During the Transformation all Worn and Held Gear is deleted
+* Once Transformed their ID Card is Locked on with only assistant-grade access
 
 When they transform they lose all gear on them and gain the following items:
 
@@ -33,3 +34,5 @@ When the Superheroine dies all the gear they were carrying is destroyed instead 
 Superheroine names are randomly assigned at Transformation, and they are ALWAYS female after transformation.
 
 Note: Most Antags can't transform using the "Super Card".
+
+Dev Note: I really should stop reusing the girl card sprite...but it's just so cute....
