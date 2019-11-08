@@ -15,3 +15,9 @@ New Items Added in "The Girly Station"
 [Mailchutes](https://github.com/MystLeissa/The-Girly-Station/wiki/Mailchutes)
 
 [Super Card](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Super-Card)
+
+[Miner's Pin](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Pins)
+
+[Girl Pin](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Pins)
+
+[Admin Pin](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Pins)
