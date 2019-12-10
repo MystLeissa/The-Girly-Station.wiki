@@ -5,9 +5,11 @@ Additionally I added the Girly Toolbox which is a Bundle that can contain 2 item
 Set A:
  - Lockable Schoolgirl Uniform (Pink)
  - Sailorfuku Accessory
+ - Winter Boots
 
 Set B:
  - Girl Radio
  - Girl Firing Pin
+ - F.R.A.M.E. Cartridge
 
-I may add additional sets depending on how these changes pan over.
+Both sets have a 25% Chance of including (real) insulated gloves. (compared to 5% on electrical Tool Kits)
