@@ -12,4 +12,6 @@ Set B:
  - Girl Firing Pin
  - F.R.A.M.E. Cartridge
 
-Both sets have a 25% Chance of including (real) insulated gloves. (compared to 5% on electrical Tool Kits). If you do not receive insulated gloves you will receive Pink Gloves with "half" electrical protection instead.
+Both sets have a 25% Chance of including (real) insulated gloves. (compared to 5% on electrical Tool Kits). If you do not receive insulated gloves you will receive Pink Gloves with "half" electrical protection instead. Pink Gloves also protect against disease to a minor degree (not as much as Latex Gloves but more than standard gloves). Pink Gloves leave fingerprints similar to latex.
+
+Additionally regardless of which set you acquire it WILL contain a Knock-off Radio Jammer. These have half the range of the normal syndicate jammer you can buy from the Uplink Store but can still be useful.
