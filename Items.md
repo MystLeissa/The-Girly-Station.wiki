@@ -16,4 +16,6 @@ New Items Added in "The Girly Station"
 
 [Girl Pin](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Pins)
 
+[New Books](https://github.com/MystLeissa/The-Girly-Station/wiki/New-Books-for-Ill-or-Good)
+
 [Admin Pin](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Pins)
