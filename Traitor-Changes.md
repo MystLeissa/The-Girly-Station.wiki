@@ -6,7 +6,7 @@ Set A:
  - Lockable Schoolgirl Uniform (Pink) [See Below]
  - Winter Boots
  - Sleepy Pen
- - Special Human Pet Collar
+ - Special Human Pet Collar [See Below]
 
 Set B:
  - Girl Radio
