@@ -18,6 +18,6 @@ Both sets have a 25% Chance of including (real) insulated gloves. (compared to 5
 
 Additionally regardless of which set you acquire it WILL contain a Knock-off Radio Jammer. These have half the range of the normal syndicate jammer you can buy from the Uplink Store but can still be useful.
 
-The Special Human Pet Collar causes it's wearer to gain the "Monkeylike" and "Dumb" Traits. It also cannot be removed once worn. It goes on the neck obviously.
+The Special Human Pet Collar causes it's wearer to gain the "Monkeylike","Pacifisist", "Trapped" and "Dumb" Traits. It also cannot be removed once worn. It goes on the neck obviously.
 
 The Schoolgirl Uniform in the Grab Bag cannot be removed with a girlkey - instead it responds to a emag.
