@@ -8,6 +8,8 @@ Gameplay:
 
 [Girl Radio](https://github.com/MystLeissa/The-Girly-Station/wiki/Girl-Radio)
 
+[Neko Language](https://github.com/MystLeissa/The-Girly-Station/wiki/Neko-Language)
+
 [pAI Camera Jack](https://github.com/MystLeissa/The-Girly-Station/wiki/pAI-Camera-Jack)
 
 [Pocket Protectors](https://github.com/MystLeissa/The-Girly-Station/wiki/Pock-Protectors)
