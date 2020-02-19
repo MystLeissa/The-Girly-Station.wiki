@@ -4,3 +4,5 @@ In the Girly Station few things are very masculine - but one of my more recent a
 Additionally I added a new quirk, that is still being balanced: Exoskeleton Suit - it basically creates a no-drop space suit and helmet on your character at roundstart that has hard-suit-quality parameters. It comes at the cost of 5(!) Positive Quirk Points but always having a pressure suit ready? Priceless. It does however conflict with the lockable Schoolgirl uniforms and I need to sort out the interactions soon enough. 
 
 Other minor additions include the Sailor Fuku Accessory (which is basically a recolored maid apron) and a bunch of tweaks to the sleep sack including a weaponized variant called the "Sleepy Sack"
+
+Some existing accessories have had their parameters changed like[Pocket Protectors](https://github.com/MystLeissa/The-Girly-Station/wiki/Pock-Protectors)
