@@ -5,4 +5,4 @@ Additionally I added a new quirk, that is still being balanced: Exoskeleton Suit
 
 Other minor additions include the Sailor Fuku Accessory (which is basically a recolored maid apron) and a bunch of tweaks to the sleep sack including a weaponized variant called the "Sleepy Sack"
 
-Some existing accessories have had their parameters changed like[Pocket Protectors](https://github.com/MystLeissa/The-Girly-Station/wiki/Pock-Protectors)
+Some existing accessories have had their parameters changed like [Pocket Protectors](https://github.com/MystLeissa/The-Girly-Station/wiki/Pock-Protectors)
