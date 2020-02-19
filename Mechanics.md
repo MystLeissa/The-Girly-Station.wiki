@@ -20,6 +20,8 @@ Gameplay:
 
 [Item Persistence](https://github.com/MystLeissa/The-Girly-Station/wiki/Round-Persistence-Revived)
 
+[Ghost Roles](https://github.com/MystLeissa/The-Girly-Station/wiki/Ghost-Roles)
+
 Structures:
 
 [Mailchutes](https://github.com/MystLeissa/The-Girly-Station/wiki/Mailchutes)
