@@ -22,6 +22,10 @@ Items:
 
 [Admin Pin](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Pins)
 
+[Girl Radio](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Girl-Radio)
+
+[Girl Radio Encryption Key](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Girl-Radio)
+
 Structures:
 
 [Mailchutes](https://github.com/MystLeissa/The-Girly-Station/wiki/Mailchutes)
