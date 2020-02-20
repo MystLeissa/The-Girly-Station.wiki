@@ -26,6 +26,8 @@ Gameplay:
 
 [Grafted Exo-skeleton Trait](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Grafted-Suits)
 
+[New Books](https://github.com/MystLeissa/The-Girly-Station/wiki/New-Books-for-Ill-or-Good)
+
 Misc Changes:
 
 [Silicon Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Silicon-Changes)
