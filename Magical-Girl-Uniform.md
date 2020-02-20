@@ -7,6 +7,7 @@ This uniform is similar to the lockable uniforms but has different unique traits
 * No Pockets
 * Custom Assets
 * Can be Showered in
+* Do NOT interfere with Surgery Steps
 * Are the "Core" asset of the transformed superheroine (This is what spawns the Super Card on death)
 * Can be Alt-Clicked to Equip a Superheroine Mask (hides identity and covers eyes)
 
