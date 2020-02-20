@@ -8,9 +8,9 @@ Items:
 
 [Accessories](https://github.com/MystLeissa/The-Girly-Station/wiki/Accessories)
 
-[Pink Keycard](https://github.com/MystLeissa/The-Girly-Station/wiki/Lockable-School-Girl-Outfits)
+[Pink Keycard](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Girl-Key)
 
-[Girlkey]
+[Girlkey](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Girl-Key)
 
 [Lockable Schoolgirl Outfits](https://github.com/MystLeissa/The-Girly-Station/wiki/Lockable-School-Girl-Outfits)
 
