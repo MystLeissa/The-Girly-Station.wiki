@@ -8,6 +8,10 @@ Items:
 
 [Accessories](https://github.com/MystLeissa/The-Girly-Station/wiki/Accessories)
 
+[Pink Keycard](https://github.com/MystLeissa/The-Girly-Station/wiki/Lockable-School-Girl-Outfits)
+
+[Girlkey]
+
 [Lockable Schoolgirl Outfits](https://github.com/MystLeissa/The-Girly-Station/wiki/Lockable-School-Girl-Outfits)
 
 [Magical Girl Uniforms](https://github.com/MystLeissa/The-Girly-Station/wiki/Magical-Girl-Uniform)
@@ -18,9 +22,9 @@ Items:
 
 [Girl Pin](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Pins)
 
-[New Books](https://github.com/MystLeissa/The-Girly-Station/wiki/New-Books-for-Ill-or-Good)
-
 [Admin Pin](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Pins)
+
+[Supermatter Matrix](https://github.com/MystLeissa/The-Girly-Station/wiki/New-Books-for-Ill-or-Good)
 
 [Girl Radio](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Girl-Radio)
 
