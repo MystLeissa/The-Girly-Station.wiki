@@ -6,7 +6,7 @@ Gameplay:
 
 [Firing Pins](https://github.com/MystLeissa/The-Girly-Station/wiki/Firing-Pins)
 
-[Girl Radio](https://github.com/MystLeissa/The-Girly-Station/wiki/Girl-Radio)
+[Girl Chat](https://github.com/MystLeissa/The-Girly-Station/wiki/Girl-Radio)
 
 [Neko Language](https://github.com/MystLeissa/The-Girly-Station/wiki/Neko-Language)
 
