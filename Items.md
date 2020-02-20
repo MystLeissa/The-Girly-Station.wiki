@@ -1,5 +1,7 @@
 New Items Added in "The Girly Station"
 
+Items:
+
 [Sleep Sacks](https://github.com/MystLeissa/The-Girly-Station/wiki/sleep-sacks)
 
 [Ignite Anywhere Match](https://github.com/MystLeissa/The-Girly-Station/wiki/Strike-Anywhere-Match)
@@ -19,3 +21,9 @@ New Items Added in "The Girly Station"
 [New Books](https://github.com/MystLeissa/The-Girly-Station/wiki/New-Books-for-Ill-or-Good)
 
 [Admin Pin](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Pins)
+
+Structures:
+
+[Mailchutes](https://github.com/MystLeissa/The-Girly-Station/wiki/Mailchutes)
+
+[The Girly Stuff Vendor](https://github.com/MystLeissa/The-Girly-Station/wiki/Girly-Stuff-Vendor)
