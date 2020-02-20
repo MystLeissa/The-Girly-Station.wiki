@@ -1,0 +1,1 @@
+Now you can attack a carbon-based life-form with paper to show it to them if your intent is set to HELP. This is a simple way for people to show others papers that they have in their hands, without having to transfer the paper item itself or drop it.
