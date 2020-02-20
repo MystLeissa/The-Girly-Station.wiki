@@ -14,6 +14,8 @@ Gameplay:
 
 [Pocket Protectors](https://github.com/MystLeissa/The-Girly-Station/wiki/Pock-Protectors)
 
+[Paperwork](https://github.com/MystLeissa/The-Girly-Station/wiki/Paperwork-Plus-Plus)
+
 [Powered Headsets](https://github.com/MystLeissa/The-Girly-Station/wiki/Powered-Headsets)
 
 [Skirts for Almost Everyone](https://github.com/MystLeissa/The-Girly-Station/wiki/Skirts-for-Almost-Everyone)
@@ -21,12 +23,6 @@ Gameplay:
 [Item Persistence](https://github.com/MystLeissa/The-Girly-Station/wiki/Round-Persistence-Revived)
 
 [Ghost Roles](https://github.com/MystLeissa/The-Girly-Station/wiki/Ghost-Roles)
-
-Structures:
-
-[Mailchutes](https://github.com/MystLeissa/The-Girly-Station/wiki/Mailchutes)
-
-[The Girly Stuff Vendor](https://github.com/MystLeissa/The-Girly-Station/wiki/Girly-Stuff-Vendor)
 
 Misc Changes:
 
