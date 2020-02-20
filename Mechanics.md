@@ -24,6 +24,8 @@ Gameplay:
 
 [Ghost Roles](https://github.com/MystLeissa/The-Girly-Station/wiki/Ghost-Roles)
 
+[Grafted Exo-skeleton Trait](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:Grafted-Suits)
+
 Misc Changes:
 
 [Silicon Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Silicon-Changes)
