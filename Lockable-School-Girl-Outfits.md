@@ -13,3 +13,5 @@ They all share these traits:
    - Do NOT interfere with Surgery Steps on the arms/legs
 
 Girlkey's usually come in a lockbox which can be found in a number of ways - however all girlkey lockboxes require a captain-class ID to open. In the unlikely event you find a key outside a lockbox it is likely that it was opened and used before you got to it.
+
+See Also [Traitor Version](https://github.com/MystLeissa/The-Girly-Station/wiki/Traitor-Changes)
