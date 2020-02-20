@@ -35,3 +35,5 @@ Misc Changes:
 [Random Event Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Random-Event-Changes)
 
 [Traitor Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Traitor-Changes)
+
+[AI Cores](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:AI-Fashion)
