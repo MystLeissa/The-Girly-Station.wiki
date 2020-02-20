@@ -1,4 +1,4 @@
-Girl Chat is the latest addition to the rc-2 branch and has been the focus of the last night and half a day's work.
+* Girl Chat is the latest addition to the rc-2 branch and has been the focus of the last night and half a day's work.
 
 Girl chat has the following properties
 
