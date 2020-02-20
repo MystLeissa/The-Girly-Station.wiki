@@ -4,7 +4,6 @@ Devices that can access this channel are:
 
 Girl Radio
 * In order to speak on this frequency your character must be FEMALE
-* You must possess a Girl Radio to use the channel
 * Girl Radios are fused to the Girl Chat Channel
 * Can be used without telecomms (as they are based on station-bounced radios)
 
