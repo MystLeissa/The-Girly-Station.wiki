@@ -20,4 +20,4 @@ Additionally regardless of which set you acquire it WILL contain a Knock-off Rad
 
 The Special Human Pet Collar causes it's wearer to gain the "Monkeylike","Pacifisist", "Trapped" and "Dumb" Traits. It also cannot be removed once worn. It goes on the neck obviously.
 
-The Schoolgirl Uniform in the Grab Bag cannot be removed with a girlkey - instead it responds to a emag.
+The Schoolgirl Uniform in the Grab Bag cannot be removed with a girlkey - instead it responds to a emag. It is also pre-equipped with a sailor fuku accessory.
