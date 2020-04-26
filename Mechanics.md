@@ -37,3 +37,5 @@ Misc Changes:
 [Traitor Changes](https://github.com/MystLeissa/The-Girly-Station/wiki/Traitor-Changes)
 
 [AI Cores](https://github.com/MystLeissa/The-Girly-Station/wiki/stub:AI-Fashion)
+
+[Gulag Life](https://github.com/MystLeissa/The-Girly-Station/wiki/Gulag-Changes)
